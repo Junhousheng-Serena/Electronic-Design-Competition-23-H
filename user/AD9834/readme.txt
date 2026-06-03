@@ -1,0 +1,17 @@
+使用CubeMX配置
+H43iit6 使用spi2
+
+绑定的引脚为
+
+#define AD9834_FSYNC_PORT  		GPIOC
+#define AD9834_FSYNC_PIN			GPIO_PIN_5		
+#define AD9834_SCLK_PORT  			GPIOB
+#define AD9834_SCLK_PIN			GPIO_PIN_10		
+#define AD9834_SDATA_PORT			GPIOC
+#define AD9834_SDATA_PIN			GPIO_PIN_1		
+#define AD9834_RESET_PORT			GPIOC
+#define AD9834_RESET_PIN			GPIO_PIN_4		
+#define AD9834_FS_PORT				GPIOB
+#define AD9834_FS_PIN				GPIO_PIN_2		
+#define AD9834_PS_PORT				GPIOB
+#define AD9834_PS_PIN				GPIO_PIN_11		
